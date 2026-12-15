@@ -8,4 +8,4 @@ It can be used from other git repositories with a helm git plugin like:
 
 If this repository is private, you need to configure the Okteto SSH key:
 
-- https://www.okteto.com/docs/administration/private-repositories/ssh-key/
+- https://www.okteto.com/docs/admin/integrations/#git-ssh-key
